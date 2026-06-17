@@ -1,0 +1,11 @@
+[ingress] session=sess_9035ea0a25087573 domain=history backends=['web', 'wikipedia'] threshold=0.9
+[router] iteration 1
+[retrieve_con] iter=1 k=3 min_cred=0.25
+[retrieve_pro] iter=1 k=3 min_cred=0.25
+[retrieve_pro] accepted=11 discarded=0
+[retrieve_con] accepted=10 discarded=0
+[advocate_con] 10 sources
+[advocate_pro] 11 sources
+[temporal_drift] drift=True latest_era=2010s declassification latest_stance=supports
+[evaluator] judging
+[evaluator] verdict=LEANING_SUPPORTING winner=SUPPORTING confidence=0.59 (sup=0.75 opp=0.65 sev=PARTIAL)

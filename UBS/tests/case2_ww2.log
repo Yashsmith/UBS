@@ -1,0 +1,11 @@
+[ingress] session=sess_b34903c7f0000247 domain=history backends=['web', 'wikipedia'] threshold=0.9
+[router] iteration 1
+[retrieve_con] iter=1 k=3 min_cred=0.25
+[retrieve_pro] iter=1 k=3 min_cred=0.25
+[retrieve_pro] accepted=20 discarded=0
+[retrieve_con] accepted=19 discarded=0
+[advocate_con] 19 sources
+[advocate_pro] 20 sources
+[temporal_drift] drift=False latest_era=1946 Proclamation of Cessation of Hostilities latest_stance=supports
+[evaluator] judging
+[evaluator] verdict=LEANING_SUPPORTING winner=SUPPORTING confidence=0.61 (sup=0.9 opp=0.7 sev=NONE)

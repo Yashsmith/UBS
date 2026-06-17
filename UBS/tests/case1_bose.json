@@ -1,0 +1,179 @@
+
+{
+  "session_id": "sess_9035ea0a25087573",
+  "query": "Did Subhas Chandra Bose die in the August 1945 plane crash in Taipei?",
+  "answer": "SUPPORTED",
+  "confidence": 0.59,
+  "confidence_label": "LOW",
+  "answered_by": "SYSTEM",
+  "status": "ANSWERED",
+  "loops_completed": 1,
+  "conclusion": "At 59% confidence the weighed, credibility-scored evidence supports the claim (winner: SUPPORTING). Note (temporal drift): Initially, the consensus strongly supported the claim that Bose died in the crash (1945-1950). However, from the 1970s onwards, dissenting theories emerged, suggesting he may have survived. This mixed stance continued into the 2000s, but recent declassifications in the 2010s have shifted the consensus back to supporting the crash theory, particularly with the release of Japanese documents confirming his death.",
+  "evidence_map": [
+    {
+      "claim": "Subhas Chandra Bose died in a plane crash in Taiwan on August 18, 1945, according to a classified Japanese government document.",
+      "source_id": "src:158e30e09f",
+      "side": "SUPPORTING",
+      "strength": "strong",
+      "source_title": "How Netaji died in a plane crash: Details in 60-year-old declassified report | India News - The Times of India",
+      "passage": "classified 60-year-old Japanese government document on Netaji Subhas Chandra Bose's death made public on Thursday clearly concludes that the legendary freedom fighter died in a plane crash in Taiwan on August 18, 1945, backing the official version.\n[...]\nLONDON: A classified 60-year-old Japanese gov",
+      "credibility_score": 0.55
+    },
+    {
+      "claim": "Multiple inquiry commissions concluded that Bose died in a plane crash on August 18, 1945.",
+      "source_id": "src:74fbc3d618",
+      "side": "SUPPORTING",
+      "strength": "strong",
+      "source_title": "The only consistent story about Subhas Chandra Bose\u2019s death is the plane crash, writes his daughter",
+      "passage": "Admittedly, these are all reasons for being uncertain about what happened to Netaji at the end of World War II. Three inquiry commissions were installed by the Indian government to investigate the circumstances of Netaji\u2019s death, headed by Shah Nawaz Khan (1956), Judge GD Khosla (1970\u201374) and Judge ",
+      "credibility_score": 0.68
+    },
+    {
+      "claim": "The US government found no direct evidence of Bose's death in an air crash, indicating uncertainty about the claim.",
+      "source_id": "src:33bc2dc14b",
+      "side": "OPPOSING",
+      "strength": "strong",
+      "source_title": "How government hid US intelligence's concerns about Netaji's death",
+      "passage": "A ministry of external affairs file created in 1978 which has now been declassified tells us that US government at the end of Second World War believed that there was no \"direct evidence\" of Subhas Bose\u2019s death in an air crash.\n[...]\nThe revelation is particularly significant because inquiries into ",
+      "credibility_score": 0.46
+    },
+    {
+      "claim": "Reports from the time included contradictory versions, suggesting the announcement of Bose's death may have been premature or fabricated.",
+      "source_id": "src:7688268236",
+      "side": "OPPOSING",
+      "strength": "strong",
+      "source_title": "Death of Subhas Chandra Bose - Wikipedia",
+      "passage": "As a result of a series of interrogations of individuals named in the following paragraphs it is confirmed as certain that S.C. Bose died in a Taihoku Military Hospital (Nammon Ward) sometime between 1700 hours and 2000 hours local time on the August 18, 1945. The cause of death was heart failure re",
+      "credibility_score": 0.75
+    }
+  ],
+  "contradictions": [
+    "The US government found no direct evidence of Bose's death in an air crash, which contradicts the claims of multiple inquiry commissions that concluded he died in the crash."
+  ],
+  "uncertainties": [
+    "The existence of conspiracy theories and alternative narratives about Bose's death may create doubt about the official accounts.",
+    "The exact nature of the inquiries and their findings may not be fully disclosed or understood, leading to potential gaps in the historical record.",
+    "While recent declassified documents support the claim that Bose died in the crash, there are still significant conspiracy theories and dissenting opinions that suggest he may have survived. The mixed evidence from various inquiry commissions adds to the uncertainty surrounding the definitive nature of his death."
+  ],
+  "temporal_analysis": {
+    "drift_detected": true,
+    "summary": "Initially, the consensus strongly supported the claim that Bose died in the crash (1945-1950). However, from the 1970s onwards, dissenting theories emerged, suggesting he may have survived. This mixed stance continued into the 2000s, but recent declassifications in the 2010s have shifted the consensus back to supporting the crash theory, particularly with the release of Japanese documents confirming his death.",
+    "latest_era": "2010s declassification",
+    "latest_era_stance": "supports",
+    "eras": [
+      {
+        "era": "1945-1950 initial official reports",
+        "dominant_stance": "supports",
+        "consensus_strength": "high",
+        "note": "Initial inquiries support the crash theory."
+      },
+      {
+        "era": "1950s inquiries",
+        "dominant_stance": "supports",
+        "consensus_strength": "high",
+        "note": "Subsequent inquiries continue to support the crash theory."
+      },
+      {
+        "era": "1970s-1990s rising dissent",
+        "dominant_stance": "refutes",
+        "consensus_strength": "moderate",
+        "note": "Emergence of conspiracy theories and dissenting opinions."
+      },
+      {
+        "era": "2000s ongoing controversy",
+        "dominant_stance": "mixed",
+        "consensus_strength": "low",
+        "note": "Continued debate with both supporting and refuting evidence."
+      },
+      {
+        "era": "2010s declassification",
+        "dominant_stance": "supports",
+        "consensus_strength": "high",
+        "note": "Recent declassifications reinforce the crash theory."
+      }
+    ],
+    "timeline": [
+      {
+        "source_id": "src:10189ac683",
+        "period": "1946",
+        "era": "1945-1950 initial official reports",
+        "stance": "supports",
+        "note": "Figgess's report confirmed Bose's death in the crash."
+      },
+      {
+        "source_id": "src:158e30e09f",
+        "period": "2005",
+        "era": "2010s declassification",
+        "stance": "supports",
+        "note": "Declassified Japanese document confirms Bose's death in the crash."
+      },
+      {
+        "source_id": "src:23c3aacf6f",
+        "period": "2015",
+        "era": "2010s declassification",
+        "stance": "supports",
+        "note": "Government inquiry and declassification of files reignite debate."
+      },
+      {
+        "source_id": "src:5e5a3e83f2",
+        "period": "2005",
+        "era": "2000s ongoing controversy",
+        "stance": "refutes",
+        "note": "Taiwan rejects the crash theory."
+      },
+      {
+        "source_id": "src:74fbc3d618",
+        "period": "1999-2005",
+        "era": "1990s-2000s inquiries",
+        "stance": "supports",
+        "note": "Mukherjee Commission's findings support the crash theory."
+      },
+      {
+        "source_id": "src:7688268236",
+        "period": "1956",
+        "era": "1950s inquiries",
+        "stance": "supports",
+        "note": "Shah Nawaz Khan Committee concludes Bose died in the crash."
+      },
+      {
+        "source_id": "src:8cc253f486",
+        "period": "1956",
+        "era": "1950s inquiries",
+        "stance": "supports",
+        "note": "Cremation records support the crash theory."
+      },
+      {
+        "source_id": "src:bede8fc92b",
+        "period": "2005",
+        "era": "2000s ongoing controversy",
+        "stance": "refutes",
+        "note": "Claims of Bose's survival and conspiracy theories."
+      },
+      {
+        "source_id": "src:de7f0ed8b0",
+        "period": "1978",
+        "era": "1970s-1990s rising dissent",
+        "stance": "refutes",
+        "note": "US intelligence file suggests no direct evidence of death."
+      },
+      {
+        "source_id": "src:1a3b2d096d",
+        "period": "2005",
+        "era": "2000s ongoing controversy",
+        "stance": "refutes",
+        "note": "Supreme Court rejects inquiry into Bose's death."
+      }
+    ]
+  },
+  "discarded_sources": [],
+  "human_decision": null,
+  "metadata": {
+    "total_sources_evaluated": 15,
+    "accepted_sources": 15,
+    "discarded_sources": 0,
+    "contradiction_count": 1,
+    "supporting_score": 0.75,
+    "opposing_score": 0.65,
+    "total_duration_ms": 143728
+  }
+}

@@ -1,0 +1,5 @@
+Question: {question}
+Claim: {claim}
+
+Sources (place each on the timeline by the period its evidence dates from / refers to):
+{sources}

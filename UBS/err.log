@@ -1,0 +1,13 @@
+[ingress] session=sess_d7d1376f4cec8503 domain=history backends=['web', 'wikipedia'] threshold=0.9
+[router] iteration 1
+[retrieve_con] iter=1 k=10 min_cred=0.25
+[retrieve_pro] iter=1 k=10 min_cred=0.25
+[retrieve_pro] accepted=36 discarded=0
+[retrieve_con] accepted=40 discarded=0
+[advocate_con] 40 sources
+[advocate_pro] 36 sources
+[evaluator] judging
+[evaluator] verdict=LEANING_SUPPORTING winner=SUPPORTING confidence=0.53 (sup=0.75 opp=0.65 sev=PARTIAL)
+[router] iteration 2
+[retrieve_con] iter=2 k=10 min_cred=0.2
+[retrieve_pro] iter=2 k=10 min_cred=0.2

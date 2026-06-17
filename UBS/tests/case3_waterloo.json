@@ -1,0 +1,167 @@
+
+{
+  "session_id": "sess_4515bf2c389abb0a",
+  "query": "Did Napoleon win the Battle of Waterloo in 1815?",
+  "answer": "REFUTED",
+  "confidence": 1.0,
+  "confidence_label": "HIGH",
+  "answered_by": "SYSTEM",
+  "status": "ANSWERED",
+  "loops_completed": 1,
+  "conclusion": "At 100% confidence the weighed, credibility-scored evidence refutes the claim (winner: OPPOSING).",
+  "evidence_map": [
+    {
+      "claim": "Napoleon's French Army was defeated by the coalition forces led by the Duke of Wellington and Field Marshal Bl\u00fccher.",
+      "source_id": "0f5f7ed171",
+      "side": "OPPOSING",
+      "strength": "strong",
+      "source_title": "",
+      "passage": "",
+      "credibility_score": null
+    },
+    {
+      "claim": "The battle marked the end of Napoleon's rule and the Napoleonic Wars.",
+      "source_id": "41dcee4f00",
+      "side": "OPPOSING",
+      "strength": "strong",
+      "source_title": "",
+      "passage": "",
+      "credibility_score": null
+    },
+    {
+      "claim": "Napoleon's defeat at Waterloo was a decisive moment that ended his imperial power.",
+      "source_id": "4ff1e17457",
+      "side": "OPPOSING",
+      "strength": "strong",
+      "source_title": "",
+      "passage": "",
+      "credibility_score": null
+    },
+    {
+      "claim": "The arrival of Prussian forces was crucial in tipping the balance against Napoleon.",
+      "source_id": "6302cc32f7",
+      "side": "OPPOSING",
+      "strength": "strong",
+      "source_title": "",
+      "passage": "",
+      "credibility_score": null
+    },
+    {
+      "claim": "Following the defeat at Waterloo, Napoleon was forced to abdicate, confirming his loss.",
+      "source_id": "b38c6e9d89",
+      "side": "OPPOSING",
+      "strength": "strong",
+      "source_title": "",
+      "passage": "",
+      "credibility_score": null
+    }
+  ],
+  "contradictions": [],
+  "uncertainties": [
+    "There are no significant uncertainties regarding the outcome of the Battle of Waterloo; all reliable sources confirm Napoleon's defeat."
+  ],
+  "temporal_analysis": {
+    "drift_detected": false,
+    "summary": "",
+    "latest_era": "1815 Battle of Waterloo",
+    "latest_era_stance": "refutes",
+    "eras": [
+      {
+        "era": "1815 Battle of Waterloo",
+        "dominant_stance": "refutes",
+        "consensus_strength": "high",
+        "note": "All sources confirm Napoleon's defeat at the Battle of Waterloo."
+      }
+    ],
+    "timeline": [
+      {
+        "source_id": "0f5f7ed171",
+        "period": "1815",
+        "era": "1815 Battle of Waterloo",
+        "stance": "refutes",
+        "note": "The French Imperial Army under Napoleon was defeated by the Seventh Coalition."
+      },
+      {
+        "source_id": "da855f3fd8",
+        "period": "1815",
+        "era": "1815 Battle of Waterloo",
+        "stance": "refutes",
+        "note": "Napoleon suffered defeat at the hands of the Duke of Wellington."
+      },
+      {
+        "source_id": "41dcee4f00",
+        "period": "1815",
+        "era": "1815 Battle of Waterloo",
+        "stance": "refutes",
+        "note": "The battle concluded Napoleon's imperial power."
+      },
+      {
+        "source_id": "e33b36889a",
+        "period": "1815",
+        "era": "1815 Battle of Waterloo",
+        "stance": "refutes",
+        "note": "The battle was decisive in ending the Napoleonic era."
+      },
+      {
+        "source_id": "998a56d173",
+        "period": "1815",
+        "era": "1815 Battle of Waterloo",
+        "stance": "refutes",
+        "note": "The battle resulted in the end of Napoleon's career."
+      },
+      {
+        "source_id": "4ff1e17457",
+        "period": "1815",
+        "era": "1815 Battle of Waterloo",
+        "stance": "refutes",
+        "note": "The battle was a significant defeat for Napoleon."
+      },
+      {
+        "source_id": "b38c6e9d89",
+        "period": "1815",
+        "era": "1815 Battle of Waterloo",
+        "stance": "refutes",
+        "note": "Napoleon's second abdication followed the defeat at Waterloo."
+      },
+      {
+        "source_id": "e33b36889a",
+        "period": "1815",
+        "era": "1815 Battle of Waterloo",
+        "stance": "refutes",
+        "note": "The battle was the last major engagement of the Napoleonic Wars."
+      },
+      {
+        "source_id": "f596a68ca9",
+        "period": "1815",
+        "era": "1815 Battle of Waterloo",
+        "stance": "refutes",
+        "note": "The battle was fought on June 18, 1815, and Napoleon was defeated."
+      },
+      {
+        "source_id": "20b78e1576",
+        "period": "1815",
+        "era": "1815 Battle of Waterloo",
+        "stance": "refutes",
+        "note": "The French army was defeated by the coalition forces."
+      },
+      {
+        "source_id": "00fac12685",
+        "period": "1815",
+        "era": "1815 Battle of Waterloo",
+        "stance": "refutes",
+        "note": "Napoleon's army was ultimately defeated despite initial advantages."
+      }
+    ]
+  },
+  "discarded_sources": [],
+  "human_decision": null,
+  "metadata": {
+    "total_sources_evaluated": 25,
+    "accepted_sources": 25,
+    "discarded_sources": 0,
+    "contradiction_count": 0,
+    "supporting_score": 0.0,
+    "opposing_score": 1.0,
+    "total_duration_ms": 134614
+  }
+}

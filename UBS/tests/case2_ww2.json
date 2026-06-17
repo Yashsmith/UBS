@@ -1,0 +1,187 @@
+
+{
+  "session_id": "sess_b34903c7f0000247",
+  "query": "Did World War II end in 1945?",
+  "answer": "SUPPORTED",
+  "confidence": 0.91,
+  "confidence_label": "HIGH",
+  "answered_by": "SYSTEM",
+  "status": "ANSWERED",
+  "loops_completed": 1,
+  "conclusion": "At 91% confidence the weighed, credibility-scored evidence supports the claim (winner: SUPPORTING).",
+  "evidence_map": [
+    {
+      "claim": "World War II officially ended in Asia on September 2, 1945, at 3:24 with the surrender of Japan on the USS Missouri.",
+      "source_id": "src:4fd2517b22",
+      "side": "SUPPORTING",
+      "strength": "strong",
+      "source_title": "End of World War II in Asia - Wikipedia",
+      "passage": "World War II officially ended in Asia on September 2, 1945, at 3:24 with the surrender of Japan on the USS Missouri. Before that, the United States dropped two atomic bombs on Japan, and the Soviet Union declared war on Japan, causing Emperor Hirohito to announce the acceptance of the Potsdam Declar",
+      "credibility_score": 0.75
+    },
+    {
+      "claim": "The unconditional surrender of Germany on May 7, 1945, marked the end of World War II in Europe.",
+      "source_id": "src:2545089795",
+      "side": "SUPPORTING",
+      "strength": "strong",
+      "source_title": "Surrender of Germany (1945) | National Archives",
+      "passage": "Citation: Act of Military Surrender; 5/7/1945; Instruments of German Surrender, 5/4/1945 - 5/10/1945; Records of the U.S. Joint Chiefs of Staff, Record Group 218; National Archives at College Park, College Park, MD.\n[...]\nThis instrument of surrender was signed on May 7, 1945, at Gen. Dwight D. Eise",
+      "credibility_score": 0.78
+    },
+    {
+      "claim": "The Japanese Instrument of Surrender was signed on September 2, 1945, marking the end of hostilities in World War II.",
+      "source_id": "src:e802e22913",
+      "side": "OPPOSING",
+      "strength": "strong",
+      "source_title": "Japanese Instrument of Surrender",
+      "passage": "The Japanese Instrument of Surrender was the printed agreement that formalized the surrender of Japan, marking the end of hostilities in World War II. It was signed by representatives from Japan and from the Allied nations: the United States, China, the United Kingdom, the Soviet Union, Australia, C",
+      "credibility_score": 0.75
+    },
+    {
+      "claim": "Heavy fighting continued in the Pacific until September 2, 1945, resulting in significant casualties.",
+      "source_id": "src:e844932f28",
+      "side": "SUPPORTING",
+      "strength": "moderate",
+      "source_title": "The forgotten end of World War Two",
+      "passage": "So, the Pacific war and indeed World War Two ended on August 15, 1945? Wrong. Heavy fighting continued until September 2 and incurred, in just three weeks, the deaths of an estimated 350,000 to 400,000 people, including tens of thousands of Japanese civilians who died of illness and starvation. In a",
+      "credibility_score": 0.55
+    }
+  ],
+  "contradictions": [],
+  "uncertainties": [
+    "The exact implications of the cessation of hostilities and the legal status of the war post-surrender may vary in interpretation.",
+    "The exact impact of the Soviet invasion on Japan's decision to surrender is not fully clear.",
+    "The interpretation of the term 'end of the war' can vary based on perspective.",
+    "The interpretation of the end of World War II can vary based on perspective, particularly regarding the significance of the Soviet Union's entry into the war against Japan and the timeline of hostilities in the Pacific."
+  ],
+  "temporal_analysis": {
+    "drift_detected": false,
+    "summary": "",
+    "latest_era": "1946 Proclamation of Cessation of Hostilities",
+    "latest_era_stance": "supports",
+    "eras": [
+      {
+        "era": "1945 end of World War II in Europe",
+        "dominant_stance": "supports",
+        "consensus_strength": "high",
+        "note": "Multiple sources confirm the end of WWII in Europe on May 8, 1945."
+      },
+      {
+        "era": "1945 end of World War II in Asia",
+        "dominant_stance": "supports",
+        "consensus_strength": "high",
+        "note": "Multiple sources confirm the end of WWII in Asia on September 2, 1945."
+      },
+      {
+        "era": "1946 Proclamation of Cessation of Hostilities",
+        "dominant_stance": "supports",
+        "consensus_strength": "moderate",
+        "note": "Proclamation 2714 formalized the end of hostilities."
+      }
+    ],
+    "timeline": [
+      {
+        "source_id": "src:2545089795",
+        "period": "1945",
+        "era": "1945 end of World War II in Europe",
+        "stance": "supports",
+        "note": "German Instrument of Surrender signed on May 7, 1945."
+      },
+      {
+        "source_id": "src:4fd2517b22",
+        "period": "1945",
+        "era": "1945 end of World War II in Europe",
+        "stance": "supports",
+        "note": "End of World War II in Europe marked by the unconditional surrender of Germany."
+      },
+      {
+        "source_id": "src:4a34eba93b",
+        "period": "1945",
+        "era": "1945 end of World War II in Europe",
+        "stance": "supports",
+        "note": "Timeline of events in 1945, the last year of World War II."
+      },
+      {
+        "source_id": "src:57fdf376f1",
+        "period": "1945",
+        "era": "1945 end of World War II in Asia",
+        "stance": "supports",
+        "note": "World War II officially ended in Asia on September 2, 1945."
+      },
+      {
+        "source_id": "src:5ed1a0314b",
+        "period": "1945",
+        "era": "1945 end of World War II in Asia",
+        "stance": "supports",
+        "note": "Japanese Instrument of Surrender signed on September 2, 1945."
+      },
+      {
+        "source_id": "src:4fd2517b22",
+        "period": "1945",
+        "era": "1945 end of World War II in Asia",
+        "stance": "supports",
+        "note": "End of World War II in Asia marked by the surrender of Japan."
+      },
+      {
+        "source_id": "src:8ddbcac627",
+        "period": "1945",
+        "era": "1945 end of World War II in Asia",
+        "stance": "supports",
+        "note": "Japanese Instrument of Surrender formalized the end of hostilities."
+      },
+      {
+        "source_id": "src:0eb068cd87",
+        "period": "1945",
+        "era": "1945 end of World War II in Asia",
+        "stance": "supports",
+        "note": "Soviet invasion of Manchuria contributed to Japan's surrender."
+      },
+      {
+        "source_id": "src:7aa36f402d",
+        "period": "1945",
+        "era": "1945 end of World War II in Asia",
+        "stance": "supports",
+        "note": "World War II ended on September 2, 1945, with Japan's surrender."
+      },
+      {
+        "source_id": "src:90fc97bdc",
+        "period": "1945",
+        "era": "1945 end of World War II in Asia",
+        "stance": "supports",
+        "note": "V-J Day marked the formal surrender of Japan."
+      },
+      {
+        "source_id": "src:4fd2517b22",
+        "period": "1945",
+        "era": "1945 end of World War II in Asia",
+        "stance": "supports",
+        "note": "End of World War II in Asia confirmed by multiple sources."
+      },
+      {
+        "source_id": "src:7aa36f402d",
+        "period": "1945",
+        "era": "1945 end of World War II in Asia",
+        "stance": "supports",
+        "note": "The surrender of Japan marked the end of World War II."
+      },
+      {
+        "source_id": "src:90d5524ec9",
+        "period": "1946",
+        "era": "1946 Proclamation of Cessation of Hostilities",
+        "stance": "supports",
+        "note": "Proclamation 2714 signed by Truman officially declared the end of hostilities."
+      }
+    ]
+  },
+  "discarded_sources": [],
+  "human_decision": null,
+  "metadata": {
+    "total_sources_evaluated": 37,
+    "accepted_sources": 37,
+    "discarded_sources": 0,
+    "contradiction_count": 0,
+    "supporting_score": 0.9,
+    "opposing_score": 0.7,
+    "total_duration_ms": 125998
+  }
+}

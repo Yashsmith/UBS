@@ -1,0 +1,29 @@
+# The Skeptic's Brief — externally configurable thresholds & policies.
+# Every value here can be overridden per-request via the INPUT object.
+
+confidence_threshold: 0.90        # min confidence to auto-answer
+max_loops: 3                      # adversarial loops before HIL
+max_sources_per_agent: 10         # top-K per side per loop
+min_credibility_score: 0.25       # below this => DISCARD before debate
+flag_credibility_below: 0.50      # below this (but >= min) => FLAG as LOW_RELIABILITY
+min_relevance_score: 0.10         # below this => treat as non-applicable / discard
+ambiguity_band: 0.05              # |supporting - opposing| <= this => ambiguous/insufficient
+fast_escalation_on_ambiguous: true
+hil_enabled: true
+
+# loop source-diversification: relax credibility floor on later loops
+loop_relax:
+  2: 0.20
+  3: 0.15
+
+# deterministic credibility scorer weights (must sum to 1.0)
+credibility_weights:
+  source_type: 0.35
+  recency: 0.20
+  author_authority: 0.25
+  citation_density: 0.20
+
+# default source backends (domain policies over OpenRouter web search)
+source_preferences:
+  - web
+  - wikipedia

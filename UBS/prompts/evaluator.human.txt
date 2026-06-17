@@ -1,0 +1,14 @@
+Question: {question}
+Claim: {claim}
+
+PRO argument (for the claim):
+{pro}
+
+CON argument (against the claim):
+{con}
+
+Temporal drift report (timeline + consensus shifts):
+{temporal}
+
+All scored sources:
+{sources}

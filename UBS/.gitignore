@@ -1,0 +1,14 @@
+# secrets — NEVER commit these
+*.key
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# runtime artifacts
+audit/
+.DS_Store

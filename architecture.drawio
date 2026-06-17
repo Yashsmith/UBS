@@ -1,0 +1,241 @@
+<mxfile host="Electron" modified="2026-06-15T08:00:00.000Z" agent="Antigravity" version="21.0.0" type="device">
+  <diagram id="adversarial-evidence-verification" name="Page-1">
+    <mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" adaptiveColors="auto" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- ═══════════════════════════ TITLE ═══════════════════════════ -->
+        <mxCell id="title" value="THE SKEPTIC&apos;S BRIEF — Adversarial Historical Evidence Verification System" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=18;fontColor=#1a237e;" vertex="1" parent="1">
+          <mxGeometry x="200" y="18" width="1254" height="42" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════ INGRESS ═══════════════════════════ -->
+        <mxCell id="user_query" value="&lt;b&gt;User Query&lt;/b&gt;&lt;br&gt;Historical Claim&lt;br&gt;&lt;i&gt;{ query, session_id, max_loops }&lt;/i&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="707" y="78" width="220" height="76" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════ AGENT 0 — ROUTER ═══════════════════════════ -->
+        <mxCell id="router" value="&lt;b&gt;AGENT 0: Router / Orchestrator&lt;/b&gt;&lt;br&gt;Normalize query · Generate anti-query · Manage loop_count (0→3)&lt;br&gt;Track used source_ids · Decide ANSWER vs HIL" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="577" y="214" width="480" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════ PHASE 1 LABEL ═══════════════════════════ -->
+        <mxCell id="phase1_label" value="— — — — — — —  PARALLEL PHASE 1: Retrieval  — — — — — — —" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontStyle=2;fontSize=11;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="477" y="322" width="680" height="24" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════ AGENT 1 — QUERY AGENT ═══════════════════════════ -->
+        <mxCell id="query_agent" value="&lt;b&gt;AGENT 1: Query Agent&lt;/b&gt;&lt;br&gt;Search: supporting evidence&lt;br&gt;BM25 + Semantic · SUPPORTS labels" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="260" y="356" width="240" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════ AGENT 2 — ANTI-QUERY AGENT ═══════════════════════════ -->
+        <mxCell id="anti_query_agent" value="&lt;b&gt;AGENT 2: Anti-Query Agent&lt;/b&gt;&lt;br&gt;Search: contradicting evidence&lt;br&gt;BM25 + Semantic · REFUTES labels" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1130" y="356" width="240" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════ HISTORICAL CORPUS ═══════════════════════════ -->
+        <mxCell id="corpus" value="&lt;b&gt;Historical Corpus&lt;/b&gt;&lt;br&gt;Wikipedia Dump&lt;br&gt;HotpotQA · FEVER&lt;br&gt;TriviaQA · HistoricalQA" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1460" y="296" width="170" height="100" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════ CREDIBILITY SCORER ═══════════════════════════ -->
+        <mxCell id="scorer" value="&lt;b&gt;[SHARED MODULE] Source Credibility Scorer&lt;/b&gt;&lt;br&gt;Dimensions: Source Type (35%) · Recency (20%) · Author Authority (25%) · Citation Density (20%)&lt;br&gt;Filter Rules: DISCARD score &lt; 0.25 · FLAG 0.25–0.50 · ACCEPT &gt; 0.50 · Bias penalty applied" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="460" y="498" width="714" height="72" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════ PHASE 2 LABEL ═══════════════════════════ -->
+        <mxCell id="phase2_label" value="— — — — — — —  PARALLEL PHASE 2: Debate  — — — — — — —" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontStyle=2;fontSize=11;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="477" y="592" width="680" height="24" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════ AGENT 3 — SUPPORTING AGENT ═══════════════════════════ -->
+        <mxCell id="supporting_agent" value="&lt;b&gt;AGENT 3: Supporting Agent&lt;/b&gt;&lt;br&gt;Build strongest FOR argument&lt;br&gt;Cite source_ids · Self-rate confidence" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="260" y="626" width="240" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════ AGENT 4 — OPPOSING AGENT ═══════════════════════════ -->
+        <mxCell id="opposing_agent" value="&lt;b&gt;AGENT 4: Opposing Agent&lt;/b&gt;&lt;br&gt;Build strongest AGAINST argument&lt;br&gt;Cite source_ids · Self-rate confidence" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1130" y="626" width="240" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════ AUDIT STORE ═══════════════════════════ -->
+        <mxCell id="audit" value="&lt;b&gt;Audit Store&lt;/b&gt;&lt;br&gt;Per-loop JSON records&lt;br&gt;Full replayable session" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1460" y="626" width="170" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════ AGENT 5 — EVALUATOR ═══════════════════════════ -->
+        <mxCell id="evaluator" value="&lt;b&gt;AGENT 5: Evaluator Agent&lt;/b&gt;&lt;br&gt;Score: Evidence Quality Delta · Argument Coverage · Source Count Asymmetry&lt;br&gt;Penalize: Contradictions (cap 0.85) · Uncited Claims (-0.10) · Uncertainty (-0.03 each)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="460" y="768" width="714" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════ DECISION DIAMOND ═══════════════════════════ -->
+        <mxCell id="decision" value="Confidence&lt;br&gt;&gt;= 90%?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="737" y="910" width="160" height="100" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════ FINAL ANSWER (OUTPUT) ═══════════════════════════ -->
+        <mxCell id="output" value="&lt;b&gt;FINAL ANSWER&lt;/b&gt;&lt;br&gt;SUPPORTED / REFUTED&lt;br&gt;INSUFFICIENT_EVIDENCE" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="94" y="1040" width="210" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════ LOOP BACK ═══════════════════════════ -->
+        <mxCell id="loop_back" value="&lt;b&gt;Loop Back&lt;/b&gt;&lt;br&gt;loop_count &lt; max (3)&lt;br&gt;Diversify source seeds" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="712" y="1050" width="210" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════ AGENT 6 — HIL ═══════════════════════════ -->
+        <mxCell id="hil_agent" value="&lt;b&gt;AGENT 6: Human Evaluator (HIL)&lt;/b&gt;&lt;br&gt;Triggered: loop = 3 OR GENUINELY_AMBIGUOUS&lt;br&gt;Reviews full debate package · Makes final call" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1130" y="1040" width="310" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--                        EDGES                           -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+
+        <!-- User Query → Router -->
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;strokeColor=#6c8ebf;" edge="1" source="user_query" target="router" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Router → Query Agent -->
+        <mxCell id="e2" value="query" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;strokeColor=#82b366;" edge="1" source="router" target="query_agent" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Router → Anti-Query Agent -->
+        <mxCell id="e3" value="anti-query" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;strokeColor=#b85450;" edge="1" source="router" target="anti_query_agent" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Corpus → Query Agent -->
+        <mxCell id="e4" value="SUPPORTS docs" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;strokeColor=#9673a6;" edge="1" source="corpus" target="query_agent" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Corpus → Anti-Query Agent -->
+        <mxCell id="e5" value="REFUTES docs" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;strokeColor=#9673a6;" edge="1" source="corpus" target="anti_query_agent" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Query Agent → Credibility Scorer -->
+        <mxCell id="e6" value="raw sources" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;strokeColor=#555555;" edge="1" source="query_agent" target="scorer" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Anti-Query Agent → Credibility Scorer -->
+        <mxCell id="e7" value="raw sources" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;strokeColor=#555555;" edge="1" source="anti_query_agent" target="scorer" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Credibility Scorer → Supporting Agent -->
+        <mxCell id="e8" value="scored + filtered" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;strokeColor=#82b366;" edge="1" source="scorer" target="supporting_agent" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Credibility Scorer → Opposing Agent -->
+        <mxCell id="e9" value="scored + filtered" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;strokeColor=#b85450;" edge="1" source="scorer" target="opposing_agent" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Supporting Agent → Evaluator -->
+        <mxCell id="e10" value="FOR reasoning chain" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;strokeColor=#82b366;fontColor=#2d7600;" edge="1" source="supporting_agent" target="evaluator" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Opposing Agent → Evaluator -->
+        <mxCell id="e11" value="AGAINST reasoning chain" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;strokeColor=#b85450;fontColor=#b85450;" edge="1" source="opposing_agent" target="evaluator" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Evaluator → Decision -->
+        <mxCell id="e12" value="confidence score" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;strokeColor=#555555;" edge="1" source="evaluator" target="decision" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Evaluator → Audit Store -->
+        <mxCell id="e13" value="log reasoning" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;strokeColor=#9673a6;" edge="1" source="evaluator" target="audit" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Decision → Final Output (YES) -->
+        <mxCell id="e14" value="YES &gt;= 90%" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;strokeColor=#82b366;fontColor=#2d7600;fontStyle=1;" edge="1" source="decision" target="output" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Decision → Loop Back (NO, loop &lt; 3) -->
+        <mxCell id="e15" value="NO &lt; 90%&#xa;loop &lt; 3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;strokeColor=#d6b656;fontStyle=1;" edge="1" source="decision" target="loop_back" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Decision → HIL (NO, loop = 3) -->
+        <mxCell id="e16" value="NO &lt; 90%&#xa;loop = 3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;strokeColor=#b85450;fontColor=#b85450;fontStyle=1;" edge="1" source="decision" target="hil_agent" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Loop Back → Router (feedback arc, left side) -->
+        <mxCell id="e17" value="new sources +&#xa;loop_count++" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;strokeColor=#d6b656;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" source="loop_back" target="router" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="470" y="1090" />
+              <mxPoint x="470" y="254" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--              CONFIDENCE SCORE ANNOTATION               -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <mxCell id="conf_note" value="Confidence Calculation:&lt;br&gt;base = (support_score - oppose_score + 1) / 2&lt;br&gt;adjusted -= contradiction penalty&lt;br&gt;adjusted -= uncertainty penalty (-0.03 each)&lt;br&gt;adjusted -= uncited claim penalty (-0.10)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff9e6;strokeColor=#d6b656;fontSize=10;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="1220" y="768" width="290" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--                        LEGEND                          -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <mxCell id="legend_bg" value="&lt;b&gt;LEGEND&lt;/b&gt;" style="swimlane;startSize=24;fillColor=#f5f5f5;strokeColor=#cccccc;html=1;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="50" y="720" width="264" height="218" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_p1" value="Orchestrator / Process" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="legend_bg">
+          <mxGeometry x="8" y="32" width="118" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_p2" value="Supporting Side" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="legend_bg">
+          <mxGeometry x="136" y="32" width="118" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_p3" value="Opposing Side / HIL" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" vertex="1" parent="legend_bg">
+          <mxGeometry x="8" y="64" width="118" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_p4" value="Shared Module / DB" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" vertex="1" parent="legend_bg">
+          <mxGeometry x="136" y="64" width="118" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_p5" value="Loop / Retry" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="legend_bg">
+          <mxGeometry x="8" y="96" width="118" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_p6" value="Decision Gate" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="legend_bg">
+          <mxGeometry x="140" y="90" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_p7" value="User / Final Output" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="legend_bg">
+          <mxGeometry x="8" y="130" width="118" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_p8" value="Final Answer (OK)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="legend_bg">
+          <mxGeometry x="136" y="140" width="118" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_p9" value="Confidence note" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff9e6;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="legend_bg">
+          <mxGeometry x="8" y="170" width="118" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_p10" value="Audit / Corpus Ref" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" vertex="1" parent="legend_bg">
+          <mxGeometry x="136" y="170" width="118" height="24" as="geometry" />
+        </mxCell>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--                     SCOPE BOX                          -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <mxCell id="scope_box" value="&lt;b&gt;System:&lt;/b&gt; The Skeptic's Brief&lt;br&gt;&lt;b&gt;Domain:&lt;/b&gt; Historical Events&lt;br&gt;&lt;b&gt;Pattern:&lt;/b&gt; Adversarial Dual-Agent + Confidence Loop + HIL&lt;br&gt;&lt;b&gt;Max Loops:&lt;/b&gt; 3  |  &lt;b&gt;Threshold:&lt;/b&gt; 90%  |  &lt;b&gt;Date:&lt;/b&gt; 2026-06-15" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#cccccc;align=left;spacingLeft=10;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="50" y="950" width="264" height="82" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

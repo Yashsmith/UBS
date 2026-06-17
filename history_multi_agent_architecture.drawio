@@ -1,0 +1,202 @@
+<mxfile host="app.diagrams.net" agent="Codex">
+  <diagram id="history-multi-agent-architecture" name="Page-1">
+    <mxGraphModel dx="1002" dy="738" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0" adaptiveColors="auto">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=18;fontColor=#1a237e;" value="HISTORY CLAIM VERIFICATION MULTI-AGENT SYSTEM ARCHITECTURE" vertex="1">
+          <mxGeometry height="40" width="1000" x="327" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="start" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;" value="START&lt;br&gt;User Historical Claim" vertex="1">
+          <mxGeometry height="70" width="100" x="777" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="ingress" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;align=left;spacingLeft=8;" value="&lt;b&gt;Ingress Validator&lt;/b&gt;&lt;br&gt;Question, corpus, source ids, metadata, timestamps&lt;br&gt;Normalize claim text and language" vertex="1">
+          <mxGeometry height="90" width="160" x="747" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="corpus" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;align=left;spacingLeft=8;" value="&lt;b&gt;History Corpus&lt;/b&gt;&lt;br&gt;Wikipedia dump&lt;br&gt;HotpotQA&lt;br&gt;FEVER&lt;br&gt;Books, archives, articles" vertex="1">
+          <mxGeometry height="100" width="170" x="80" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="indexing" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;align=left;spacingLeft=8;" value="&lt;b&gt;Parsing and Indexing&lt;/b&gt;&lt;br&gt;Extract passages&lt;br&gt;Deduplicate sources&lt;br&gt;Attach citations and metadata" vertex="1">
+          <mxGeometry height="90" width="160" x="300" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="source_scoring" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=8;" value="&lt;b&gt;Source Reliability Scorer&lt;/b&gt;&lt;br&gt;Primary vs secondary&lt;br&gt;Recency, authority, bias&lt;br&gt;Metadata completeness" vertex="1">
+          <mxGeometry height="90" width="160" x="520" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="router" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;align=left;spacingLeft=8;" value="&lt;b&gt;Router Agent&lt;/b&gt;&lt;br&gt;Creates paired tasks&lt;br&gt;Claim query and anti-claim query&lt;br&gt;Sets iteration budget" vertex="1">
+          <mxGeometry height="90" width="160" x="747" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="query_agent" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=8;" value="&lt;b&gt;Query Agent&lt;/b&gt;&lt;br&gt;Searches evidence supporting original claim&lt;br&gt;Example: Bose died in plane crash" vertex="1">
+          <mxGeometry height="90" width="180" x="520" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="antiquery_agent" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d6b656;fontSize=11;align=left;spacingLeft=8;" value="&lt;b&gt;Anti-Query Agent&lt;/b&gt;&lt;br&gt;Searches evidence for opposite claim&lt;br&gt;Example: Bose did not die in plane crash" vertex="1">
+          <mxGeometry height="90" width="190" x="955" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="supporting_agent" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=8;" value="&lt;b&gt;Supporting Debate Agent&lt;/b&gt;&lt;br&gt;Builds argument for claim&lt;br&gt;Uses citations, reliability score, relevance score&lt;br&gt;Flags weak evidence" vertex="1">
+          <mxGeometry height="110" width="180" x="520" y="645" as="geometry" />
+        </mxCell>
+        <mxCell id="opposing_agent" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d6b656;fontSize=11;align=left;spacingLeft=8;" value="&lt;b&gt;Opposing Debate Agent&lt;/b&gt;&lt;br&gt;Builds argument for anti-claim&lt;br&gt;Uses citations, reliability score, relevance score&lt;br&gt;Flags contradictions" vertex="1">
+          <mxGeometry height="110" width="190" x="955" y="645" as="geometry" />
+        </mxCell>
+        <mxCell id="contradiction" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=light-dark(#6C8EBF,#58A346);fontSize=11;align=center;spacingLeft=8;" value="&lt;b&gt;Temporal Drift Agent&amp;nbsp;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="110" width="160" x="757" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="evaluator" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;align=left;spacingLeft=8;" value="&lt;b&gt;Evaluator Agent&lt;/b&gt;&lt;br&gt;Compares both reasonings&lt;br&gt;Computes side confidence&lt;br&gt;Can output insufficient evidence" vertex="1">
+          <mxGeometry height="100" width="160" x="747" y="805" as="geometry" />
+        </mxCell>
+        <mxCell id="threshold" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=center;" value="Confidence &gt;= 90%?" vertex="1">
+          <mxGeometry height="100" width="140" x="757" y="945" as="geometry" />
+        </mxCell>
+        <mxCell id="loop_control" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=center;" value="Loop count &lt; 3?" vertex="1">
+          <mxGeometry height="100" width="140" x="520" y="945" as="geometry" />
+        </mxCell>
+        <mxCell id="human" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;align=left;spacingLeft=8;" value="&lt;b&gt;Human Evaluator&lt;/b&gt;&lt;br&gt;Receives full supporting and opposing reasoning&lt;br&gt;Makes final judgment when confidence stays low" vertex="1">
+          <mxGeometry height="95" width="170" x="300" y="955" as="geometry" />
+        </mxCell>
+        <mxCell id="final_answer" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=8;" value="&lt;b&gt;Final Answer Builder&lt;/b&gt;&lt;br&gt;Selected side or insufficient evidence&lt;br&gt;Confidence score&lt;br&gt;Evidence table and uncertainty signals" vertex="1">
+          <mxGeometry height="100" width="190" x="1020" y="955" as="geometry" />
+        </mxCell>
+        <mxCell id="egress" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;" value="END&lt;br&gt;Answer + Citations + Confidence" vertex="1">
+          <mxGeometry height="80" width="120" x="1260" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="audit" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;align=left;spacingLeft=8;" value="&lt;b&gt;Async Audit Store&lt;/b&gt;&lt;br&gt;Inputs, retrieved passages, agent prompts, scores, decisions, timestamps&lt;br&gt;Append-only replay record" vertex="1">
+          <mxGeometry height="100" width="210" x="1180" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="replay" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;align=left;spacingLeft=8;" value="&lt;b&gt;Replay and Feedback Module&lt;/b&gt;&lt;br&gt;Re-run same decision deterministically&lt;br&gt;Add new sources&lt;br&gt;Capture human feedback and corrections" vertex="1">
+          <mxGeometry height="100" width="210" x="1180" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="policies" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;align=left;spacingLeft=8;" value="&lt;b&gt;Config and Safety Policies&lt;/b&gt;&lt;br&gt;Confidence threshold: 90%&lt;br&gt;Max loops: 3&lt;br&gt;Per-agent budget caps&lt;br&gt;Citation requirement&lt;br&gt;No unsupported historical claims" vertex="1">
+          <mxGeometry height="120" width="210" x="1180" y="645" as="geometry" />
+        </mxCell>
+        <mxCell id="observability" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;align=left;spacingLeft=8;" value="&lt;b&gt;Observability&lt;/b&gt;&lt;br&gt;Traces per request&lt;br&gt;Retrieval latency&lt;br&gt;Confidence distribution&lt;br&gt;HIL escalation rate&lt;br&gt;Source failure rate" vertex="1">
+          <mxGeometry height="120" width="190" x="1450" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="contract" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;align=left;spacingLeft=8;" value="&lt;b&gt;Agent Message Contract&lt;/b&gt;&lt;br&gt;request_id, claim, stance, iteration&lt;br&gt;evidence[], source_id, passage, reliability, relevance&lt;br&gt;reasoning_summary, confidence, failure_flags" vertex="1">
+          <mxGeometry height="120" width="210" x="80" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="failure" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d6b656;fontSize=11;align=left;spacingLeft=8;" value="&lt;b&gt;Failure Isolation&lt;/b&gt;&lt;br&gt;Missing corpus: return insufficient evidence&lt;br&gt;Agent failure: retry or mark degraded&lt;br&gt;Source failure: continue with available evidence" vertex="1">
+          <mxGeometry height="110" width="210" x="80" y="645" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" edge="1" parent="1" source="start" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;strokeColor=#555555;" target="ingress">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" edge="1" parent="1" source="ingress" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;strokeColor=#555555;" target="router">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" edge="1" parent="1" source="corpus" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;strokeColor=#555555;" target="indexing">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" edge="1" parent="1" source="indexing" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;strokeColor=#555555;" target="source_scoring">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge5" edge="1" parent="1" source="source_scoring" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;strokeColor=#555555;" target="ingress">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge6" edge="1" parent="1" source="router" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;strokeColor=#555555;" target="query_agent" value="Parallel">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge7" edge="1" parent="1" source="router" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;strokeColor=#555555;" target="antiquery_agent" value="Parallel">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge8" edge="1" parent="1" source="query_agent" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;strokeColor=#555555;" target="supporting_agent">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge9" edge="1" parent="1" source="antiquery_agent" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;strokeColor=#555555;" target="opposing_agent">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge10" edge="1" parent="1" source="supporting_agent" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;strokeColor=#555555;" target="contradiction">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge11" edge="1" parent="1" source="opposing_agent" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;strokeColor=#555555;" target="contradiction">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge12" edge="1" parent="1" source="supporting_agent" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;strokeColor=#555555;" target="evaluator">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge13" edge="1" parent="1" source="opposing_agent" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;strokeColor=#555555;" target="evaluator">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge14" edge="1" parent="1" source="contradiction" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;strokeColor=#555555;" target="evaluator">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge15" edge="1" parent="1" source="evaluator" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;strokeColor=#555555;" target="threshold">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge16" edge="1" parent="1" source="threshold" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;strokeColor=#555555;" target="loop_control" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge17" edge="1" parent="1" source="threshold" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;strokeColor=#555555;" target="final_answer" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge18" edge="1" parent="1" source="loop_control" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;strokeColor=#555555;" target="router" value="Yes: broaden search">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="590" y="1100" />
+              <mxPoint x="430" y="1100" />
+              <mxPoint x="430" y="390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge19" edge="1" parent="1" source="loop_control" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;strokeColor=#555555;" target="human" value="No: escalate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge20" edge="1" parent="1" source="human" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;strokeColor=#555555;" target="final_answer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge21" edge="1" parent="1" source="final_answer" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;strokeColor=#555555;" target="egress">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge22" edge="1" parent="1" source="evaluator" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;strokeColor=#555555;dashed=1;" target="audit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge23" edge="1" parent="1" source="final_answer" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;strokeColor=#555555;dashed=1;" target="audit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge24" edge="1" parent="1" source="audit" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;strokeColor=#555555;dashed=1;" target="replay">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge25" edge="1" parent="1" source="replay" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;strokeColor=#555555;dashed=1;" target="router" value="New sources">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge26" edge="1" parent="1" source="policies" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;strokeColor=#555555;dashed=1;" target="router">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge27" edge="1" parent="1" source="observability" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;strokeColor=#555555;dashed=1;" target="audit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge28" edge="1" parent="1" source="contract" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;strokeColor=#555555;dashed=1;" target="query_agent">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge29" edge="1" parent="1" source="failure" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;strokeColor=#555555;dashed=1;" target="evaluator">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_bg" parent="1" style="swimlane;startSize=24;fillColor=#f5f5f5;strokeColor=#cccccc;html=1;fontSize=11;align=center;" value="&lt;b&gt;LEGEND&lt;/b&gt;" vertex="1">
+          <mxGeometry height="220" width="280" x="50" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_process" parent="legend_bg" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" value="Process / Flow" vertex="1">
+          <mxGeometry height="25" width="120" x="10" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_problem" parent="legend_bg" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d6b656;fontSize=11;" value="Failure / Risk" vertex="1">
+          <mxGeometry height="25" width="120" x="140" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_impact" parent="legend_bg" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" value="Human / Safety" vertex="1">
+          <mxGeometry height="25" width="120" x="10" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_solution" parent="legend_bg" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Decision / Agent" vertex="1">
+          <mxGeometry height="25" width="120" x="140" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_ref" parent="legend_bg" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" value="Reference / Store" vertex="1">
+          <mxGeometry height="25" width="120" x="10" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_decision" parent="legend_bg" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" value="Decision Gate" vertex="1">
+          <mxGeometry height="55" width="90" x="155" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="scope_box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#cccccc;align=left;spacingLeft=10;fontSize=11;html=1;" value="&lt;b&gt;Scope:&lt;/b&gt; History-domain multi-agent claim verification&lt;br&gt;&lt;b&gt;Author:&lt;/b&gt; Codex&lt;br&gt;&lt;b&gt;Date:&lt;/b&gt; 2026-06-15" vertex="1">
+          <mxGeometry height="70" width="280" x="50" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="kDzNHJwPmgyr4HzoUEQN-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Text" vertex="1">
+          <mxGeometry height="30" width="60" x="930" y="830" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
